@@ -1,0 +1,9 @@
+# https://scholar.cu.edu.eg/?q=afahmy/pages/dataset
+torch
+torchvision
+numpy
+matplotlib
+scikit-learn
+seaborn
+pandas
+tensorboard
