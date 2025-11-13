@@ -1,0 +1,64 @@
+======================================================================
+FINAL TRAINING REPORT
+======================================================================
+
+Timestamp: 2025-11-04 08:00:18
+Best Model: Inception V3
+Validation Accuracy: 85.47%
+Validation Loss: 0.4326
+Precision: 0.8635
+Recall: 0.8547
+F1-Score: 0.8571
+
+Per-class Performance:
+----------------------------------------------------------------------
+
+benign:
+  Precision: 0.9344
+  Recall: 0.8636
+  F1-Score: 0.8976
+  Support: 66
+
+malignant:
+  Precision: 0.8125
+  Recall: 0.8387
+  F1-Score: 0.8254
+  Support: 31
+
+normal:
+  Precision: 0.7083
+  Recall: 0.8500
+  F1-Score: 0.7727
+  Support: 20
+
+======================================================================
+ALL MODELS COMPARISON
+======================================================================
+
+
+ResNet50:
+  Final Train Loss: 0.4334
+  Final Train Accuracy: 87.55%
+  Final Val Loss: 0.9340
+  Final Val Accuracy: 63.25%
+  Precision: 0.6819
+  Recall: 0.6325
+  F1-Score: 0.6292
+
+VGG16:
+  Final Train Loss: 0.9634
+  Final Train Accuracy: 56.04%
+  Final Val Loss: 1.0521
+  Final Val Accuracy: 56.41%
+  Precision: 0.3182
+  Recall: 0.5641
+  F1-Score: 0.4069
+
+Inception V3:
+  Final Train Loss: 0.1538
+  Final Train Accuracy: 94.87%
+  Final Val Loss: 0.4326
+  Final Val Accuracy: 85.47%
+  Precision: 0.8635
+  Recall: 0.8547
+  F1-Score: 0.8571

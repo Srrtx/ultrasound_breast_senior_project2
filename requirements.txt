@@ -7,3 +7,4 @@ scikit-learn
 seaborn
 pandas
 tensorboard
+torchaudio --index-url https://download.pytorch.org/whl/cu121
